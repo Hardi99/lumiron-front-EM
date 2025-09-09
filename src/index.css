@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+/* Variables CSS custom pour TESSAN */
+:root {
+  --tessan-green: #0F352D;
+  --tessan-green-light: #2a453e;
+  --tessan-beige: #FEFBED;
+}
+
+/* Styles globaux pour l'application TESSAN */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', 
+              'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', sans-serif;
+  margin: 0;
+  padding: 0;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Classes utilitaires custom */
+.bg-tessan-green {
+  background-color: var(--tessan-green);
+}
+.bg-tessan-beige {
+  background-color: var(--tessan-beige);
+}
+
+.bg-tessan-green-light {
+  background-color: var(--tessan-green-light);
+}
+
+.text-tessan-green {
+  color: var(--tessan-green);
+}
+
+/* Styles personnalisés pour les transitions fluides */
+.transition-smooth {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Custom scrollbar pour la sidebar */
+.sidebar-scroll::-webkit-scrollbar {
+  width: 4px;
+}
+
+.sidebar-scroll::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.sidebar-scroll::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.3);
+  border-radius: 2px;
+}
+
+.sidebar-scroll::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.5);
+}
